@@ -29,9 +29,9 @@ Performance variation/degradation in the sockets provider can be due to the affi
 
 ### PSM2 Provider
 
-**<u>Progress</u>**
-
 Note: PSM2 users should use libfabric 1.6 or later to achieve the best performance and most efficient resource utilization in Sandia OpenSHMEM applications.
+
+**<u>Progress</u>**
 
 Performance variation/degradation in the PSM2 provider can be due to the affinity and polling interval of the progress thread.  The PSM2 provider allows you to control the duty cycle and affinity of the progress thread through the `FI_PSM2_PROG_INTERVAL` and `FI_PSM2_PROG_AFFINITY` environment variables.  Refer to the provider manpage for additional details (latest version is here: https://ofiwg.github.io/libfabric/master/man/fi_psm2.7.html).
 
