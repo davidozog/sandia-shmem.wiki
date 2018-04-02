@@ -31,6 +31,8 @@ Performance variation/degradation in the sockets provider can be due to the affi
 
 **<u>Progress</u>**
 
+Note: PSM2 users should use libfabric 1.6 or later to achieve the best performance and most efficient resource utilization in Sandia OpenSHMEM applications.
+
 Performance variation/degradation in the PSM2 provider can be due to the affinity and polling interval of the progress thread.  The PSM2 provider allows you to control the duty cycle and affinity of the progress thread through the `FI_PSM2_PROG_INTERVAL` and `FI_PSM2_PROG_AFFINITY` environment variables.  Refer to the provider manpage for additional details (latest version is here: https://ofiwg.github.io/libfabric/master/man/fi_psm2.7.html).
 
 SOS can also improve progress performance with the "manual progress" mode.  To enable manual progress, pass `--enable-manual-progress` at configure time.  Manual progress mode makes intermittent libfabric calls to read a receiver counter, forcing the runtime to make progress.  This setting is particularly effective with the PSM2 provider when using multiple threads in `SHMEM_THREAD_MULTIPLE` mode.
