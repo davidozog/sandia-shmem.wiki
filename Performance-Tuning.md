@@ -1,4 +1,3 @@
-# Performance Tuning
 This page discusses methods for optimizing and troubleshooting the performance of Sandia OpenSHMEM applications.
 
 ## FAQ
