@@ -50,7 +50,7 @@ You can put a file `hfi1.conf` under `/etc/modprobe.d` to make this the default 
 ```
 options hfi1 num_user_contexts=80
 ```
-The OPA 100 HFI supports up to 160 contexts, but you may find optimal performance with 80.
+The Intel&reg; Omni-Path Architecture 100 HFI supports up to 160 contexts, but you may find optimal performance with 80.
 
 
 ## Portals 4 Performance Considerations:
