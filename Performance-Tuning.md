@@ -66,7 +66,7 @@ STX[8] = [ 2S 1S 1S 1S 3P 3P 0S 0S ]
 ```
 shows that this PE uses 8 STX resources.  The first STX has 2 shared contexts, the next 3 STXs have 1 shared context each, and the next two have 3 private contexts each.  The 7th and 8th STXs are unused.
 
-Setting `SHMEM_OFI_STX_AUTO` may not achieve the optimal performance, so it may be necessary to set additional parameters.  When `SHMEM_OFI_STX_AUTO` is enabled, you may optionally set the SHMEM_OFI_STX_NODE_MAX value to the desired maximum number of STXs per compute node (instead of using the value provided by libfabric by `SHMEM_OFI_STX_AUTO`).  These STXs are evenly partitioned across PEs that reside on the same compute node.  If `SHMEM_OFI_STX_AUTO` is off, then `SHMEM_OFI_STX_NODE_MAX` has no effect.
+Setting `SHMEM_OFI_STX_AUTO` may not achieve the optimal performance, so it may be necessary to set additional parameters.  When `SHMEM_OFI_STX_AUTO` is enabled, you may optionally set the `SHMEM_OFI_STX_NODE_MAX` value to the desired maximum number of STXs per compute node (instead of using the value provided by libfabric by `SHMEM_OFI_STX_AUTO`).  These STXs are evenly partitioned across PEs that reside on the same compute node.  If `SHMEM_OFI_STX_AUTO` is off, then `SHMEM_OFI_STX_NODE_MAX` has no effect.
 
 Setting `SHMEM_OFI_STX_DISABLE_PRIVATE` may improve load balance across transmit resources, especially in scenarios where the number of contexts exceeds the number of STXs.
 
