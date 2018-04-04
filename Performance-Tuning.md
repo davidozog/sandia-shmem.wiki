@@ -70,5 +70,5 @@ Setting `SHMEM_OFI_STX_AUTO` may not achieve the optimal performance, so it may 
 
 Setting `SHMEM_OFI_STX_DISABLE_PRIVATE` may improve load balance across transmit resources, especially in scenarios where the number of contexts exceeds the number of STXs.
 
-Other STX parameters related to the allocation algorithm (`SHMEM_OFI_STX_ALLOCATOR` and `SHMEM_OFI_STX_THRESHOLD`) may also improve the performance of Sandia OpenSHMEM applications.  More information on these parameters and others can be found in the `README` file.
+Other STX parameters related to the allocation algorithm (`SHMEM_OFI_STX_ALLOCATOR` and `SHMEM_OFI_STX_THRESHOLD`) may also improve the performance of Sandia OpenSHMEM applications.  More information on these parameters and others can be found in the [README](https://github.com/Sandia-OpenSHMEM/SOS/blob/master/README) file.
 
